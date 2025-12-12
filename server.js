@@ -30,6 +30,9 @@ db.connect((err) => {
         console.log('✅ Connected to MySQL Database');
     }
 });
+app.get('/',async (req,res)=>{
+    res.status(200).json({ message: 'API is working' });
+})
 
 // --- 3. REGISTRATION ROUTE ---
 app.post('/api/register', (req, res) => {
